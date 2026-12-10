@@ -1,0 +1,12 @@
+{
+    "abDependencies": {
+        "@allblue/ts0": "https://github.com/allblue-pl/js_ts0",
+        "spocky": "https://github.com/allblue-pl/js_spocky"
+    },
+    "abTS": {
+        "tsconfig": ".",
+        "libs": [
+          "."
+        ]
+    }
+}

@@ -1,7 +1,8 @@
 {
   "name": "spk-tinymce",
+  "type": "module",
   "version": "0.0.1",
   "dependencies": {
-    "tinymce": "5.8.*"
+    "tinymce": "8.10.*"
   }
 }
