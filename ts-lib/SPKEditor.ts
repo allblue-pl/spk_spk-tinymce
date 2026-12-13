@@ -34,8 +34,6 @@ export default class SPKEditor {
                 " | table | code" :
                 toolbar;
 
-        console.log(plugins, toolbar);
-
         this.#editor = null;
         this.#content = '';
         this.#htmlElement = node.htmlElement;
